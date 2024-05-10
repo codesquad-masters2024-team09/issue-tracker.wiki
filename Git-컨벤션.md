@@ -4,8 +4,8 @@
 # 브랜치 전략
 - 기본적으로 GitHub Flow 전략을 따른다.
 
-## 브랜치 이름 컨벤션
-main - dev - *issue-task/#{issue-number}*
+## 브랜치 이름 규칙
+main(프로덕션) - dev(개발) - *issue-task/#{issue-number}*
 
 ex) feat/#1
 
