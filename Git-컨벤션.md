@@ -2,7 +2,7 @@
 최종 수정일: 2024-05-10
 
 # 브랜치 전략
-- 기본적으로 GitHub Flow 전략을 따른다.
+- 기본적으로 간단한 프로젝트에 적합한 GitHub Flow 전략을 따른다.
 
 ## 브랜치 이름 규칙
 main(프로덕션) - dev(개발) - *issue-task/#{issue-number}*
